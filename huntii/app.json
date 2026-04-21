@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "HUNTII",
+    "slug": "huntii",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FDF0F3"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.huntii.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "HUNTII utilise ta caméra pour prendre des selfies authentiques.",
+        "NSPhotoLibraryUsageDescription": "HUNTII accède à ta galerie pour tes photos de profil.",
+        "NSLocationWhenInUseUsageDescription": "HUNTII utilise ta position pour te montrer des profils près de toi.",
+        "NSMicrophoneUsageDescription": "HUNTII utilise le micro pour les messages vocaux."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FDF0F3"
+      },
+      "package": "com.huntii.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "NOTIFICATIONS",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-camera",
+      "expo-image-picker",
+      "expo-location",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#D4506A"
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ],
+    "scheme": "huntii"
+  }
+}
